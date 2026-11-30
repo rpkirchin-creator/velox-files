@@ -1,4 +1,5 @@
-# Velox-fileManager/kryptLock (`velox-files_1.5.0_amd64.deb`)
+# Velox-fileManager/kryptLock 
+(`velox-files_1.5.0_amd64.deb`)
 
 A high-efficiency GTK4 + Libadwaita file manager for **Ubuntu (`x86_64` / `amd64`)**, built alongside an interactive React + Express `.deb` builder workspace targeting **Node `v20.20.2`** and **npm `10.8.2`**.
 
