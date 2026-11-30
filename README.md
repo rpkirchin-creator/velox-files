@@ -11,7 +11,7 @@ A high-efficiency GTK4 + Libadwaita file manager for **Ubuntu (`x86_64` / `amd64
 
 
 
-![Alt text describing the Screenshot](screenshotv3.png)
+![KryptLock](Screenshotv3.png)
 
 
 ## Key Features
