@@ -1,0 +1,6 @@
+High-efficiency GTK4 file manager with virtualized tree, Nautilus Scripts, and trigram search
+Velox Files provides a virtualized Gtk.TreeListModel directory tree, Dual-Pane Split View (F3), Ctrl+H dotfiles toggle, Gtk.MultiSelection, non-blocking async copy/move queue with conflict resolution, Bulk Rename, File Compare (SHA-256 + unified diff), dynamic Nautilus Scripts (~/.local/share/nautilus/Scripts), Email To, Hover Preview, Light/Dark themes, and a pausable/stoppable SQLite FTS5 trigram + glob search indexer. 
+
+Velox-fileManager/kryptLock
+
+https://github.com/rpkirchin-creator/Velox-filemanager-kryptLock.git

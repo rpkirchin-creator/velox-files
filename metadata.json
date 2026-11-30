@@ -1,0 +1,8 @@
+{
+  "name": "Velox Files",
+  "description": "High-efficiency Ubuntu file manager featuring an expandable multi-level tree structure, full context-menu file operations, sub-millisecond trigram search, and native .deb package generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
